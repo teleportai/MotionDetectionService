@@ -1,0 +1,5 @@
+# Code owners for pull-request review routing.
+# Update @teleportai/<team-or-user> to match your org's GitHub teams or maintainers.
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+* @teleportai/motion-detection-maintainers
